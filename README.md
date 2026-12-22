@@ -16,8 +16,6 @@
 **AI Engineer** · **CSBS B.Tech Student** · **Narula Institute of Technology**
 
 🧠 **Mission:** Master AI development, from prompts to production models
-🚀 **Status:** 🟢 Open to collaboration and internships
-📍 **Based in:** Shyamnagar, West Bengal, India
 
 - 🎓 **Education:** B.Tech, Computer Science and Business Systems (CSBS), Narula Institute of Technology
 - 🔭 **Currently:** Building AI-powered projects and exploring LLM applications
