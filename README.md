@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=800&lines=Hi,+I'm+Zoya+Asif+%F0%9F%91%8B" alt="Hi, I'm Zoya Asif" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=4000&pause=1000&color=0EA5E9&background=00000000&center=true&vCenter=true&random=false&width=800&height=70&lines=Hi,+I'm+Zoya+Asif+%F0%9F%91%8B;From+prompts+to+production+%F0%9F%A4%96" alt="Hi, I'm Zoya Asif, from prompts to production" />
 
 <br/>
 
