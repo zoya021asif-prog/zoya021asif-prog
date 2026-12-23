@@ -1,10 +1,22 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=4000&pause=1000&color=0EA5E9&background=00000000&center=true&vCenter=true&random=false&width=800&height=70&lines=Hi,+I'm+Zoya+Asif+%F0%9F%91%8B;From+prompts+to+production+%F0%9F%A4%96" alt="Hi, I'm Zoya Asif, from prompts to production" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:0EA5E9&height=230&section=header&text=Zoya%20Asif&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20From%20Prompts%20to%20Production&descAlignY=57&descSize=19&descAlign=50" alt="Zoya Asif, AI Engineer" width="100%"/>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=zoya021asif-prog&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS)
+<h3>Turning prompts into products people actually use</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/Role-AI%20Engineer-7C3AED?style=flat-square&labelColor=0F172A" alt="Role"/>
+  <img src="https://img.shields.io/badge/Focus-LLM%20Applications-0EA5E9?style=flat-square&labelColor=0F172A" alt="Focus"/>
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/zoya-asif-672296386/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:zoya021asif@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=zoya021asif-prog&style=flat-square&color=7C3AED&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
 
