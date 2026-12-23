@@ -94,10 +94,14 @@
 
 ## 🚀 Projects
 
-> Upload your project links here, and I'll write a short description for each.
+### [BriefReady — AI-Assisted Project Brief Generator](https://github.com/zoya021asif-prog/BRIEFREADY)
 
-- **Project 1:** *Coming soon*
-- **Project 2:** *Coming soon*
+A web application that turns client requests and multi-message conversations into structured, editable project briefs. It helps freelancers and developers identify unclear requirements, missing details, conflicting instructions, and decisions that need client confirmation before development begins.
+
+- **Key features:** Conversation analysis, evidence-linked requirements, clarification questions, client review links, and multi-project workspace.
+- **AI integration:** Google Gemini with a deterministic fallback when the API is unavailable.
+- **Tech stack:** React, Vite, JavaScript, Netlify Functions, Netlify Blobs, and Google Gemini.
+- **Live demo:** [briefready2021.netlify.app](https://briefready2021.netlify.app/)
 
 ---
 
