@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=800&lines=Hi,+I'm+Zoya+Asif+%F0%9F%91%8B;AI+Engineer+in+the+making+%F0%9F%A4%96;CSBS+Student+%40+Narula+Institute+of+Technology;Building+intelligent+things+with+Python+%26+LLMs" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=800&lines=Hi,+I'm+Zoya+Asif+%F0%9F%91%8B" alt="Hi, I'm Zoya Asif" />
 
 <br/>
 
