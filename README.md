@@ -113,18 +113,6 @@ A web application that turns client requests and multi-message conversations int
 - **Tech stack:** React, Vite, JavaScript, Netlify Functions, Netlify Blobs, and Google Gemini.
 - **Live demo:** [briefready2021.netlify.app](https://briefready2021.netlify.app/)
 
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zoya-asif-672296386/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zoya021asif@gmail.com)
-
-</div>
-
----
 
 <div align="center">
 
