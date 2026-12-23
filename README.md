@@ -1,22 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:0EA5E9&height=230&section=header&text=Zoya%20Asif&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20From%20Prompts%20to%20Production&descAlignY=57&descSize=19&descAlign=50" alt="Zoya Asif, AI Engineer" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=800&lines=Hi,+I'm+Zoya+Asif+%F0%9F%91%8B" alt="Hi, I'm Zoya Asif" />
 
 <br/>
 
-<h3>Turning prompts into products people actually use</h3>
-
-<p>
-  <img src="https://img.shields.io/badge/Role-AI%20Engineer-7C3AED?style=flat-square&labelColor=0F172A" alt="Role"/>
-  <img src="https://img.shields.io/badge/Focus-LLM%20Applications-0EA5E9?style=flat-square&labelColor=0F172A" alt="Focus"/>
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/zoya-asif-672296386/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:zoya021asif@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=zoya021asif-prog&style=flat-square&color=7C3AED&label=PROFILE+VIEWS" alt="Profile Views"/>
+![Profile Views](https://komarev.com/ghpvc/?username=zoya021asif-prog&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS)
 
 </div>
 
@@ -113,6 +101,18 @@ A web application that turns client requests and multi-message conversations int
 - **Tech stack:** React, Vite, JavaScript, Netlify Functions, Netlify Blobs, and Google Gemini.
 - **Live demo:** [briefready2021.netlify.app](https://briefready2021.netlify.app/)
 
+---
+
+## 📫 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zoya-asif-672296386/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zoya021asif@gmail.com)
+
+</div>
+
+---
 
 <div align="center">
 
